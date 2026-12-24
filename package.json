@@ -1,7 +1,7 @@
 {
   "name": "crewdeck",
   "version": "0.1.0",
-  "description": "Two AIs, one goal, one shared table. One does the work, a different one checks it, and you stay in charge.",
+  "description": "Multiple AIs working together on one goal, at one shared table. They catch each other's mistakes, and you have the final say.",
   "type": "module",
   "license": "MIT",
   "engines": {

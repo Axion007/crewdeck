@@ -1,13 +1,15 @@
 <h1 align="center"><img src="public/icon.svg" width="44" alt=""><br>Crewdeck</h1>
 
-<p align="center"><b>Two AIs, one goal, one shared table.</b><br>
-One AI does the work. A different one checks it. You watch it happen, and you have the final say.</p>
+<p align="center"><b>Multiple AIs working together on one goal, at one shared table.</b><br>
+They do the work, catch each other's mistakes, and leave the final say to you.</p>
 
 ![Four pages of a dinner plan on a table. Three have green ticks, and one has a yellow note about a wrong price.](docs/images/table.jpg)
 
 ## Why
 
-Many people use more than one AI and end up copying answers between them to see which one is right. Crewdeck puts two of them at the same table. You describe what you want once, and they work on it together where you can see it.
+Many people use more than one AI and end up copying answers between them to see which one is right. Crewdeck puts them at the same table. You describe what you want once, and they work on it together where you can see it.
+
+**Today, Crewdeck runs two AIs at a time:** one does the work and a different one checks it. You choose which two, and you can swap either one mid-job. Teams of up to four, with a lead AI, are [next](#what-is-next).
 
 It is made for everyday use. You do not need to know what an agent, a prompt chain or a token is.
 
