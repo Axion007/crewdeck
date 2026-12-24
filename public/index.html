@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crewdeck</title><link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<section id="home" hidden>
+  <div class="home-in">
+    <p class="brand"><img src="/icon.svg" alt="" width="28" height="28">Crewdeck <span class="demo" hidden>Demo with scripted AIs</span></p>
+    <h1>What do you want to get done?</h1>
+    <form id="start">
+      <textarea id="goal" rows="3" maxlength="6000" aria-label="Your goal" placeholder="Describe it in your own words"></textarea>
+      <div id="examples"></div>
+      <div class="seats">
+        <label class="seat maker"><span>Does the work</span><select id="maker"></select><small></small></label>
+        <label class="seat checker"><span>Checks the work</span><select id="checker"></select><small></small></label>
+        <div class="seat limit"><span id="limit-label">Stop after</span><div class="step"><button type="button" data-step="-1" aria-label="Fewer turns">−</button><output id="limit" aria-labelledby="limit-label">6</output><button type="button" data-step="1" aria-label="More turns">+</button></div><small>turns. Most goals take 2 to 4.</small></div>
+      </div>
+      <p id="home-error" class="error" role="alert"></p>
+      <button class="go">Start</button>
+    </form>
+    <div id="recent"></div>
+  </div>
+</section>
+<section id="room" hidden>
+  <header>
+    <button id="back" aria-label="All goals"><img src="/icon.svg" alt="" width="26" height="26"></button>
+    <h1 id="title"></h1><span class="demo" hidden>Demo</span>
+    <button id="motion"></button>
+    <button id="usage" aria-haspopup="dialog"></button>
+    <button id="halt"></button>
+  </header>
+  <main>
+    <aside id="p-maker" class="panel maker" aria-label="The AI doing the work"></aside>
+    <div id="stage"><div id="table"><div id="surface"></div><div id="lamp"></div><div id="cards"></div></div><div id="now"><p id="line" role="status"></p><div id="acts"></div></div></div>
+    <aside id="p-checker" class="panel checker" aria-label="The AI checking the work"></aside>
+  </main>
+</section>
+<dialog id="reader"></dialog>
+<dialog id="topup"></dialog>
+<div id="toast" role="alert" hidden></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

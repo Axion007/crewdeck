@@ -1,0 +1,29 @@
+{
+  "name": "crewdeck",
+  "version": "0.1.0",
+  "description": "Two AIs, one goal, one shared table. One does the work, a different one checks it, and you stay in charge.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "demo": "node server.mjs --demo",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Axion007/crewdeck.git"
+  },
+  "keywords": [
+    "ai",
+    "multi-agent",
+    "chatgpt",
+    "codex",
+    "claude",
+    "gemini",
+    "antigravity",
+    "beginner-friendly"
+  ]
+}
